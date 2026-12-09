@@ -34,8 +34,6 @@ def rearrange_input_for_max_distance(input_data: list, start: str = 'r') -> list
 
 def main():
     input = read_waypoint_data("day2/inputdata.txt")
-    #input = "rybryb" # 32
-    #input = "vrvbvg" # 33
     input_data = [s.lower() for s in input]
 
     rearranged_input = rearrange_input_for_max_distance(input_data)
